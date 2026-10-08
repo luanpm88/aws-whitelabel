@@ -3,7 +3,7 @@
 <div class="mc-card" style="background:var(--color-bg-subtle, #f7f8fa);">
     <div style="padding:var(--space-5);">
         <h3 style="margin:0 0 var(--space-3) 0;font-size:var(--text-base);display:flex;align-items:center;gap:var(--space-2);">
-            <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--color-primary);">help_outline</span>
+            <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--color-teal);">help_outline</span>
             {{ trans('awswhitelabel::messages.guideline_select.title') }}
         </h3>
 

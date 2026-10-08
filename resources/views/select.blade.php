@@ -68,7 +68,7 @@
                 <span class="material-symbols-rounded" aria-hidden="true">warning</span>
                 {{ trans('awswhitelabel::messages.select.no_zones') }}
             </div>
-            <a href="{{ action('\Acelle\Plugin\AwsWhitelabel\Controllers\MainController@editKey') }}" class="mc-btn mc-btn-default">
+            <a href="{{ action('\Acelle\Plugin\AwsWhitelabel\Controllers\MainController@editKey') }}" class="mc-btn mc-btn-secondary">
                 {{ trans('awswhitelabel::messages.action.edit_credentials') }}
             </a>
         @else

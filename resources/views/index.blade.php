@@ -56,7 +56,7 @@
         <div id="awswl-test-result" class="mc-alert" style="display:none;margin-bottom:var(--space-3);"></div>
 
         <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);">
-            <button type="button" id="awswl-test-btn" class="mc-btn mc-btn-default">
+            <button type="button" id="awswl-test-btn" class="mc-btn mc-btn-secondary">
                 <span class="material-symbols-rounded" aria-hidden="true">network_check</span>
                 {{ trans('awswhitelabel::messages.action.test_connection') }}
             </button>
@@ -66,7 +66,7 @@
             <a href="{{ action('\Acelle\Plugin\AwsWhitelabel\Controllers\MainController@selectDomain') }}" class="mc-btn mc-btn-ghost">
                 {{ trans('awswhitelabel::messages.action.change_domain') }}
             </a>
-            <button type="button" class="mc-btn mc-btn-ghost" id="awswl-disconnect-btn" style="color:var(--color-danger);margin-left:auto;">
+            <button type="button" class="mc-btn mc-btn-ghost" id="awswl-disconnect-btn" style="color:var(--color-error);margin-left:auto;">
                 {{ trans('awswhitelabel::messages.action.disconnect') }}
             </button>
         </div>
